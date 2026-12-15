@@ -1,11 +1,10 @@
-# Agora 2027, édition enrichie
+# Agora 2027 - navigation multipage
 
-Remplacer les fichiers `index.html` et `data.json` dans le dépôt GitHub Pages existant. Le site ne comporte plus les deux logos décoratifs inutiles au-dessus des fiches.
+Cette mise à jour conserve le `data.json` déjà présent dans ton dépôt. Ajoute ou remplace seulement : `index.html`, `partis.html`, `actualites.html` et `methode.html`.
 
-La veille est assurée par `.github/workflows/veille.yml` et `monitor.py` ; conserver ou remplacer ces fichiers si nécessaire. Dans GitHub : Settings > Actions > General > Workflow permissions, autoriser l'écriture, puis lancer le workflow dans Actions. La collecte est quotidienne, mais seules les nouvelles références documentaires sont ajoutées automatiquement.
+- `index.html` devient la page **Comparer** et s’affiche en premier.
+- `partis.html` contient les fiches avec couleurs et logos issus des sites officiels.
+- `actualites.html` lit `monitoring.json`.
+- `methode.html` explique la méthode.
 
-## Éditorial
-- Les 131 idées sont tirées de documents publics primaires des formations. Certaines sont historiques ou municipales, clairement étiquetées. Ce ne sont pas 131 engagements validés pour 2027.
-- Une fiche sans idées ne signifie pas que le parti n'a pas de programme. Elle reste à documenter.
-- La veille des programmes de tous les partis n'est pas encore automatique : la collecte actuelle surveille uniquement Vie-publique.fr. Une revue humaine doit valider les changements.
-- Les dirigeants et candidatures doivent être vérifiés avant chaque publication importante.
+Ne supprime pas `data.json`, `monitoring.json`, `monitor.py` ni `.github/workflows/veille.yml` de la version précédente. Les logos sont chargés en ligne via le service de favicon de Google ; si ce service est bloqué, le site reste fonctionnel mais les logos ne s’affichent pas.
