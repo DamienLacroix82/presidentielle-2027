@@ -29,90 +29,32 @@
       "id": "lfi",
       "name": "La France insoumise",
       "family": "Gauche",
-      "leader": "Direction collective ; Jean-Luc Mélenchon, figure nationale",
-      "history": "Mouvement créé en 2016 autour du programme L'Avenir en commun.",
-      "next": "Candidature de Jean-Luc Mélenchon soutenue par Les Écologistes dans le cadre de la coalition approuvée le 13 décembre 2026.",
+      "leader": "Jean-Luc Mélenchon, figure nationale",
+      "history": "Mouvement créé en 2016.",
+      "next": "Surveiller les annonces, les alliances et la publication du programme 2027.",
       "url": "https://lafranceinsoumise.fr/",
-      "positions": [
-        "Renforcement des services publics et de l'école publique.",
-        "Investissements dans l'hôpital public.",
-        "Planification écologique et transition énergétique.",
-        "Encadrement des loyers et logement social.",
-        "Diplomatie de non-alignement et coopération internationale.",
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
       "ideas": [
         [
           {
-            "text": "Renforcement des services publics et de l'école publique.",
+            "text": "Renforcer les moyens de l’école publique",
             "source": "https://lafranceinsoumise.fr/2022/06/28/declaration-politique-du-groupe-parlementaire-de-la-france-insoumise/",
-            "status": "Orientation historique, à préciser dans un programme 2027",
-            "published": "2022-06-28",
-            "kind": "proposition historique",
-            "explanation": "Renforcement des services publics et de l'école publique. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Orientation parlementaire historique",
+            "published": "2022",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           }
         ],
         [
           {
-            "text": "Investissements dans l'hôpital public.",
+            "text": "Investir dans les services publics de santé",
             "source": "https://lafranceinsoumise.fr/2022/06/28/declaration-politique-du-groupe-parlementaire-de-la-france-insoumise/",
-            "status": "Orientation historique, à préciser dans un programme 2027",
-            "published": "2022-06-28",
-            "kind": "proposition historique",
-            "explanation": "Investissements dans l'hôpital public. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Orientation parlementaire historique",
+            "published": "2022",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           }
         ],
-        [
-          {
-            "text": "Planification écologique et transition énergétique.",
-            "source": "https://lafranceinsoumise.fr/2022/06/28/declaration-politique-du-groupe-parlementaire-de-la-france-insoumise/",
-            "status": "Orientation historique, à préciser dans un programme 2027",
-            "published": "2022-06-28",
-            "kind": "proposition historique",
-            "explanation": "Planification écologique et transition énergétique. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
-          }
-        ],
-        [
-          {
-            "text": "Encadrement des loyers et logement social.",
-            "source": "https://lafranceinsoumise.fr/2022/06/28/declaration-politique-du-groupe-parlementaire-de-la-france-insoumise/",
-            "status": "Orientation historique, à préciser dans un programme 2027",
-            "published": "2022-06-28",
-            "kind": "proposition historique",
-            "explanation": "Encadrement des loyers et logement social. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
-          }
-        ],
-        [
-          {
-            "text": "Diplomatie de non-alignement et coopération internationale.",
-            "source": "https://lafranceinsoumise.fr/2022/06/28/declaration-politique-du-groupe-parlementaire-de-la-france-insoumise/",
-            "status": "Orientation historique, à préciser dans un programme 2027",
-            "published": "2022-06-28",
-            "kind": "proposition historique",
-            "explanation": "Diplomatie de non-alignement et coopération internationale. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
-          }
-        ],
+        [],
+        [],
+        [],
         [],
         [],
         [],
@@ -136,449 +78,420 @@
       "id": "eco",
       "name": "Les Écologistes",
       "family": "Écologie",
-      "leader": "Marine Tondelier (direction associée, à revérifier)",
-      "history": "Formation issue du courant écologiste, anciennement Europe Écologie Les Verts.",
-      "next": "Accord de coalition avec LFI approuvé le 13 décembre 2026 (67 % des suffrages exprimés). Marine Tondelier a retiré sa candidature présidentielle ; le parti conserve son identité et ses orientations propres.",
+      "leader": "Marine Tondelier, figure nationale",
+      "history": "Courant écologiste, anciennement EELV.",
+      "next": "Coalition électorale avec LFI annoncée en décembre 2026 ; conserver les positions distinctes des deux formations.",
       "url": "https://lesecologistes.fr/",
-      "positions": [
-        "Éducation publique et égalité des chances.",
-        "Renforcement de la santé publique.",
-        "Biodiversité, sobriété et décarbonation.",
-        "Rénovation énergétique et logement abordable.",
-        "Coopération européenne et diplomatie climatique.",
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/20210819_tondelier.m_5686.jpg?width=360",
-      "photoCredit": "Greenbox, CC BY-SA 4.0",
-      "photoSource": "https://commons.wikimedia.org/wiki/File:20210819_tondelier.m_5686.jpg",
       "ideas": [
         [
           {
             "text": "Renforcer les moyens de l’Éducation nationale",
             "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Renforcer les moyens de l’Éducation nationale. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
-            "text": "Démocratiser l’accès à l’enseignement supérieur",
+            "text": "Démocratiser l’enseignement supérieur",
             "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Démocratiser l’accès à l’enseignement supérieur. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
-          },
-          {
-            "text": "Clarifier les parcours scolaires",
-            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Clarifier les parcours scolaires. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
             "text": "Protéger les enfants en danger",
             "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Protéger les enfants en danger. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           }
         ],
         [
           {
             "text": "Investir dans l’hôpital public",
             "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Investir dans l’hôpital public. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
             "text": "Rendre l’assurance maladie universelle",
             "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Rendre l’assurance maladie universelle. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
             "text": "Protéger le grand âge",
             "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Protéger le grand âge. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
-          },
-          {
-            "text": "Créer un droit à une alimentation de qualité",
-            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Créer un droit à une alimentation de qualité. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           }
         ],
         [
           {
-            "text": "Restaurer la biodiversité terrestre",
+            "text": "Restaurer la biodiversité",
             "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Restaurer la biodiversité terrestre. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Réduire les substances toxiques",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Protéger l’eau potable",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
             "text": "Accélérer la transition énergétique",
             "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Accélérer la transition énergétique. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
             "text": "Prioriser la sobriété",
             "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Prioriser la sobriété. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
-          },
-          {
-            "text": "Développer l’agroécologie",
-            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Développer l’agroécologie. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
-          },
-          {
-            "text": "Déployer des mobilités propres et accessibles",
-            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Déployer des mobilités propres et accessibles. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           }
         ],
         [
           {
             "text": "Répondre à la crise du logement",
             "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Répondre à la crise du logement. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
             "text": "Développer une sécurité sociale climatique",
             "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Développer une sécurité sociale climatique. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           }
         ],
         [
           {
-            "text": "Défendre une Europe plus fédérale",
+            "text": "Soutenir l’Ukraine",
             "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Défendre une Europe plus fédérale. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
-          },
-          {
-            "text": "Soutenir l’Ukraine face à la Russie",
-            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Soutenir l’Ukraine face à la Russie. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
             "text": "Défendre le droit international",
             "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Défendre le droit international. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
-            "text": "Promouvoir une diplomatie de paix",
+            "text": "Promouvoir une diplomatie féministe",
             "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Promouvoir une diplomatie de paix. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
-          },
-          {
-            "text": "Développer une diplomatie féministe",
-            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Développer une diplomatie féministe. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           }
         ],
         [
           {
             "text": "Amplifier la politique féministe",
             "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Amplifier la politique féministe. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
-          },
-          {
-            "text": "Défendre les droits des personnes LGBTQIA+",
-            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Défendre les droits des personnes LGBTQIA+. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
             "text": "Lutter contre les discriminations",
             "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Lutter contre les discriminations. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [],
+        [],
+        [
+          {
+            "text": "Proposer une autre réforme des retraites",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [],
+        [
+          {
+            "text": "Refonder une police républicaine",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
-            "text": "Développer une diplomatie féministe",
+            "text": "Renforcer les moyens de la justice",
             "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
-            "status": "Position publiée, non programme 2027",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Développer une diplomatie féministe. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Lutter contre le narcotrafic",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [
+          {
+            "text": "Améliorer les conditions de travail",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Favoriser des rémunérations dignes",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [],
+        [
+          {
+            "text": "Investir dans l’agroécologie",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Créer un droit à une alimentation de qualité",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [],
+        [
+          {
+            "text": "Déployer des mobilités propres et accessibles",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [
+          {
+            "text": "Changer de Constitution",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Renforcer la décentralisation",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [
+          {
+            "text": "Développer une défense européenne",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           }
         ],
         [],
         [],
         [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        []
+        [
+          {
+            "text": "Protéger les libertés numériques",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Projet du parti, détails à approfondir",
+            "published": "",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ]
       ]
     },
     {
       "id": "ps",
       "name": "Parti socialiste",
       "family": "Gauche",
-      "leader": "Direction à confirmer depuis une source actualisée",
-      "history": "Parti issu du congrès d'Épinay de 1971, ancré dans la social-démocratie.",
-      "next": "Suivre la désignation du candidat et les propositions 2027.",
+      "leader": "Direction à vérifier",
+      "history": "Parti refondé au congrès d’Épinay en 1971.",
+      "next": "Surveiller les annonces, les alliances et la publication du programme 2027.",
       "url": "https://parti-socialiste.fr/",
-      "positions": [
-        "Moyens éducatifs et réduction des effectifs.",
-        "Défense de l'hôpital public.",
-        "Transition énergétique et renouvelables.",
-        "Soutien au logement social.",
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
       "ideas": [
         [
           {
-            "text": "Viser 23 élèves par classe dans le secondaire (proposition budgétaire 2026)",
+            "text": "Viser 23 élèves par classe au secondaire",
             "source": "https://parti-socialiste.fr/actualites/budget-2026-nos-propositions-pour-les-lyceen-nes-et-pour-leur-avenir-dans-lenseignement-superieur/",
-            "status": "Position publiée, non programme 2027",
+            "status": "Propositions octobre 2026",
             "published": "2026-10-15",
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Viser 23 élèves par classe dans le secondaire (proposition budgétaire 2026). Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
-            "text": "Recruter des CPE, AED et AESH",
+            "text": "Recruter CPE, AED et AESH",
             "source": "https://parti-socialiste.fr/actualites/budget-2026-nos-propositions-pour-les-lyceen-nes-et-pour-leur-avenir-dans-lenseignement-superieur/",
-            "status": "Position publiée, non programme 2027",
+            "status": "Propositions octobre 2026",
             "published": "2026-10-15",
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Recruter des CPE, AED et AESH. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
-            "text": "Abroger Parcoursup et réformer l’orientation",
+            "text": "Abroger Parcoursup",
             "source": "https://parti-socialiste.fr/actualites/budget-2026-nos-propositions-pour-les-lyceen-nes-et-pour-leur-avenir-dans-lenseignement-superieur/",
-            "status": "Position publiée, non programme 2027",
+            "status": "Propositions octobre 2026",
             "published": "2026-10-15",
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Abroger Parcoursup et réformer l’orientation. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
-            "text": "Ouvrir 100 000 places à l’université",
+            "text": "Créer 100 000 places universitaires",
             "source": "https://parti-socialiste.fr/actualites/budget-2026-nos-propositions-pour-les-lyceen-nes-et-pour-leur-avenir-dans-lenseignement-superieur/",
-            "status": "Position publiée, non programme 2027",
+            "status": "Propositions octobre 2026",
             "published": "2026-10-15",
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Ouvrir 100 000 places à l’université. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
-            "text": "Renforcer les bourses et les moyens des CROUS",
+            "text": "Renforcer bourses et CROUS",
             "source": "https://parti-socialiste.fr/actualites/budget-2026-nos-propositions-pour-les-lyceen-nes-et-pour-leur-avenir-dans-lenseignement-superieur/",
-            "status": "Position publiée, non programme 2027",
+            "status": "Propositions octobre 2026",
             "published": "2026-10-15",
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Renforcer les bourses et les moyens des CROUS. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           }
         ],
         [
           {
-            "text": "Lancer un plan de reconstruction de l’hôpital public",
-            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
-            "status": "Contre-budget 2023, non programme 2027",
-            "published": "2023-10-31",
-            "kind": "proposition historique",
-            "explanation": "Lancer un plan de reconstruction de l’hôpital public. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "text": "Créer une complémentaire santé publique gratuite pour les 18–25 ans",
+            "source": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+            "status": "Priorités budgétaires 2026",
+            "published": "2026-09-24",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
-            "text": "Supprimer le reste à charge pour la moitié des Français les moins aisés",
-            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
-            "status": "Contre-budget 2023, non programme 2027",
-            "published": "2023-10-31",
-            "kind": "proposition historique",
-            "explanation": "Supprimer le reste à charge pour la moitié des Français les moins aisés. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "text": "Investir dans l’hôpital public et les EHPAD",
+            "source": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+            "status": "Priorités budgétaires 2026",
+            "published": "2026-09-24",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
-            "text": "Transformer la réduction d’impôt EHPAD en crédit d’impôt pour les ménages modestes",
-            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
-            "status": "Contre-budget 2023, non programme 2027",
-            "published": "2023-10-31",
-            "kind": "proposition historique",
-            "explanation": "Transformer la réduction d’impôt EHPAD en crédit d’impôt pour les ménages modestes. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "text": "Rembourser les actes de prévention à 100 %",
+            "source": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+            "status": "Priorités budgétaires 2026",
+            "published": "2026-09-24",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Rendre obligatoire le Nutri-Score",
+            "source": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+            "status": "Priorités budgétaires 2026",
+            "published": "2026-09-24",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [],
+        [
+          {
+            "text": "Maintenir l’encadrement des loyers",
+            "source": "https://parti-socialiste.fr/communiques-de-presse/logement-mettre-fin-a-lencadrement-des-loyers-serait-une-erreur-majeure/",
+            "status": "Communiqué juin 2026",
+            "published": "2026-06-04",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [],
+        [
+          {
+            "text": "Consacrer 3 milliards d’euros supplémentaires à la lutte contre les violences sexistes et sexuelles",
+            "source": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+            "status": "Priorités budgétaires 2026",
+            "published": "2026-09-24",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Renforcer police, justice et hébergement des victimes",
+            "source": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+            "status": "Priorités budgétaires 2026",
+            "published": "2026-09-24",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           }
         ],
         [
           {
-            "text": "Financer 125 000 rénovations performantes supplémentaires",
-            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
-            "status": "Contre-budget 2023, non programme 2027",
-            "published": "2023-10-31",
-            "kind": "proposition historique",
-            "explanation": "Financer 125 000 rénovations performantes supplémentaires. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "text": "Baisser la CSG pour les revenus du travail sous 2 700 € mensuels",
+            "source": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+            "status": "Priorités budgétaires 2026",
+            "published": "2026-09-24",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
-            "text": "Proposer un abonnement de train national à 48 € par mois",
-            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
-            "status": "Contre-budget 2023, non programme 2027",
-            "published": "2023-10-31",
-            "kind": "proposition historique",
-            "explanation": "Proposer un abonnement de train national à 48 € par mois. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "text": "Porter le SMIC à 1 700 € nets",
+            "source": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+            "status": "Priorités budgétaires 2026",
+            "published": "2026-09-24",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
-            "text": "Doubler le Fonds vert pour les collectivités",
-            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
-            "status": "Contre-budget 2023, non programme 2027",
-            "published": "2023-10-31",
-            "kind": "proposition historique",
-            "explanation": "Doubler le Fonds vert pour les collectivités. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "text": "Organiser une conférence salariale",
+            "source": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+            "status": "Priorités budgétaires 2026",
+            "published": "2026-09-24",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           }
         ],
         [
           {
-            "text": "Construire 125 000 logements sociaux neufs (objectif du contre-budget 2023 pour 2024)",
-            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
-            "status": "Contre-budget 2023, non programme 2027",
-            "published": "2023-10-31",
-            "kind": "proposition historique",
-            "explanation": "Construire 125 000 logements sociaux neufs (objectif du contre-budget 2023 pour 2024). Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "text": "Rendre la CSG progressive",
+            "source": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+            "status": "Priorités budgétaires 2026",
+            "published": "2026-09-24",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
-            "text": "Créer de nouvelles places d’hébergement d’urgence",
-            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
-            "status": "Contre-budget 2023, non programme 2027",
-            "published": "2023-10-31",
-            "kind": "proposition historique",
-            "explanation": "Créer de nouvelles places d’hébergement d’urgence. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "text": "Taxer davantage les héritages très élevés",
+            "source": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+            "status": "Priorités budgétaires 2026",
+            "published": "2026-09-24",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
-            "text": "Supprimer la niche fiscale Airbnb",
-            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
-            "status": "Contre-budget 2023, non programme 2027",
-            "published": "2023-10-31",
-            "kind": "proposition historique",
-            "explanation": "Supprimer la niche fiscale Airbnb. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "text": "Soutenir une taxe sur les grandes fortunes",
+            "source": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+            "status": "Priorités budgétaires 2026",
+            "published": "2026-09-24",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Taxer les géants du numérique",
+            "source": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+            "status": "Priorités budgétaires 2026",
+            "published": "2026-09-24",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           }
         ],
         [],
@@ -586,13 +499,39 @@
         [],
         [],
         [],
+        [
+          {
+            "text": "Créer un plan d’urgence agricole d’un milliard d’euros",
+            "source": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+            "status": "Priorités budgétaires 2026",
+            "published": "2026-09-24",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Aider les exploitations à s’adapter aux aléas climatiques",
+            "source": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+            "status": "Priorités budgétaires 2026",
+            "published": "2026-09-24",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
         [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
+        [
+          {
+            "text": "Créer un prêt à taux zéro pour un véhicule électrique",
+            "source": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+            "status": "Priorités budgétaires 2026",
+            "published": "2026-09-24",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Investir dans les transports collectifs",
+            "source": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+            "status": "Priorités budgétaires 2026",
+            "published": "2026-09-24",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
         [],
         [],
         [],
@@ -605,55 +544,195 @@
       "id": "pcf",
       "name": "Parti communiste français",
       "family": "Gauche",
-      "leader": "Fabien Roussel (figure nationale, fonction à revérifier)",
-      "history": "Fondé en 1920 après le congrès de Tours ; tradition communiste et ouvrière.",
-      "next": "Suivre la candidature et le programme publiés.",
+      "leader": "Fabien Roussel, figure nationale",
+      "history": "Parti fondé en 1920.",
+      "next": "Surveiller les annonces, les alliances et la publication du programme 2027.",
       "url": "https://www.pcf.fr/",
-      "positions": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
       "ideas": [
+        [
+          {
+            "text": "Abroger Parcoursup",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Créer des places dans l’enseignement supérieur",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [
+          {
+            "text": "Rembourser les soins à 100 % par la Sécurité sociale",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Pré-recruter du personnel soignant",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [],
+        [
+          {
+            "text": "Construire 200 000 logements par an",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Rénover thermiquement 700 000 logements par an",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [],
+        [],
+        [
+          {
+            "text": "Porter le SMIC à 2 200 € bruts",
+            "source": "https://www.pcf.fr/posts/4OZQ5dIGafhS3Ilbh4NdgA/budget-2027-lecornu-annonce-une-saignee-sociale-au-service-du-capital",
+            "status": "Propositions septembre 2026",
+            "published": "2026-09-18",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Plafonner le carburant à 1,60 €/litre",
+            "source": "https://www.pcf.fr/posts/4OZQ5dIGafhS3Ilbh4NdgA/budget-2027-lecornu-annonce-une-saignee-sociale-au-service-du-capital",
+            "status": "Propositions septembre 2026",
+            "published": "2026-09-18",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Baisser les prix de l’électricité et du gaz de 30 %",
+            "source": "https://www.pcf.fr/posts/4OZQ5dIGafhS3Ilbh4NdgA/budget-2027-lecornu-annonce-une-saignee-sociale-au-service-du-capital",
+            "status": "Propositions septembre 2026",
+            "published": "2026-09-18",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [],
+        [
+          {
+            "text": "Abroger la retraite à 64 ans et revenir à 60 ans",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Indexer les pensions sur l’inflation",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [],
+        [],
+        [
+          {
+            "text": "Sécuriser l’emploi et la formation rémunérée",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Augmenter les salaires",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Promouvoir l’égalité professionnelle femmes-hommes",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [
+          {
+            "text": "Créer un fonds public de 500 milliards d’euros",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Relocaliser les productions stratégiques",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [],
+        [
+          {
+            "text": "Construire 20 EPR2",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Développer les renouvelables sous maîtrise publique",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [
+          {
+            "text": "Investir dans le rail et les transports collectifs",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
         [],
         [],
         [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
+        [
+          {
+            "text": "Créer un revenu d’autonomie étudiant",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Réserver 10 % des embauches aux moins de 25 ans",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Créer un ministère de l’Enfance",
+            "source": "https://www.pcf.fr/pacte_2025_travail",
+            "status": "Pacte programmatique 2025",
+            "published": "2025",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
         [],
         []
       ]
@@ -662,34 +741,10 @@
       "id": "pp",
       "name": "Place publique",
       "family": "Gauche",
-      "leader": "Raphaël Glucksmann (figure nationale)",
-      "history": "Mouvement politique créé en 2018, pro-européen et social-écologiste.",
-      "next": "Suivre les engagements et les décisions d'alliance.",
+      "leader": "Raphaël Glucksmann, figure nationale",
+      "history": "Mouvement fondé en 2018.",
+      "next": "Surveiller les annonces, les alliances et la publication du programme 2027.",
       "url": "https://place-publique.eu/",
-      "positions": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
       "ideas": [
         [],
         [],
@@ -719,89 +774,70 @@
       "id": "rn",
       "name": "Rassemblement national",
       "family": "Droite nationale",
-      "leader": "Jordan Bardella (direction associée, à revérifier)",
-      "history": "Fondé en 1972 sous le nom Front national ; renommé Rassemblement national en 2018.",
-      "next": "Suivre la désignation définitive et les livrets 2027.",
+      "leader": "Jordan Bardella, figure nationale",
+      "history": "Fondé en 1972 sous le nom Front national ; renommé en 2018.",
+      "next": "Surveiller les annonces, les alliances et la publication du programme 2027.",
       "url": "https://rassemblementnational.fr/",
-      "positions": [
-        "Priorité aux savoirs fondamentaux.",
-        "Accès aux soins et déserts médicaux.",
-        "Écologie du localisme et souveraineté énergétique.",
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/MEP_Jordan_Bardella.jpg?width=360",
-      "photoCredit": "© Union européenne, 2024",
-      "photoSource": "https://commons.wikimedia.org/wiki/File:MEP_Jordan_Bardella.jpg",
       "ideas": [
         [
           {
             "text": "Mettre l’accent sur les savoirs fondamentaux",
             "source": "https://rassemblementnational.fr/livrets-thematiques",
-            "status": "Livret thématique, engagement 2027 à confirmer",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Mettre l’accent sur les savoirs fondamentaux. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Livret thématique, à réévaluer",
+            "published": "2022",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           }
         ],
         [
           {
-            "text": "Agir sur l’accès aux soins et les déserts médicaux",
+            "text": "Agir sur les déserts médicaux",
             "source": "https://rassemblementnational.fr/livrets-thematiques",
-            "status": "Livret thématique, engagement 2027 à confirmer",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Agir sur l’accès aux soins et les déserts médicaux. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "status": "Livret thématique, à réévaluer",
+            "published": "2022",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           }
         ],
+        [],
+        [],
+        [],
+        [],
         [
           {
-            "text": "Promouvoir une « écologie du localisme »",
-            "source": "https://rassemblementnational.fr/livrets-thematiques",
-            "status": "Livret thématique, engagement 2027 à confirmer",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Promouvoir une « écologie du localisme ». Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "text": "Baisser la TVA sur carburants et énergie à 5,5 %",
+            "source": "https://rassemblementnational.fr/communiques/economies-justice-fiscale-et-defense-du-pouvoir-dachat-les-propositions-concretes-du-rn-aux-dialogues-de-bercy",
+            "status": "Communiqué 2023",
+            "published": "2023-09-06",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           },
           {
-            "text": "Mettre en avant la souveraineté énergétique",
-            "source": "https://rassemblementnational.fr/livrets-thematiques",
-            "status": "Livret thématique, engagement 2027 à confirmer",
-            "published": null,
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Mettre en avant la souveraineté énergétique. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "text": "Suspendre la TVA sur les biens de première nécessité",
+            "source": "https://rassemblementnational.fr/communiques/economies-justice-fiscale-et-defense-du-pouvoir-dachat-les-propositions-concretes-du-rn-aux-dialogues-de-bercy",
+            "status": "Communiqué 2023",
+            "published": "2023-09-06",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           }
         ],
         [
           {
-            "text": "Maintenir la définition des projets de logement social au niveau national et local plutôt qu’au niveau de la Commission européenne",
-            "source": "https://rassemblementnational.fr/communiques/logement-social-et-simplification-environnementale-le-rn-fait-reculer-bruxelles",
-            "status": "Communiqué de novembre 2026, non programme 2027",
-            "published": "2026-11",
-            "kind": "orientation publique à confirmer pour 2027",
-            "explanation": "Maintenir la définition des projets de logement social au niveau national et local plutôt qu’au niveau de la Commission européenne. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
-            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+            "text": "Taxer les surdividendes et surprofits",
+            "source": "https://rassemblementnational.fr/communiques/economies-justice-fiscale-et-defense-du-pouvoir-dachat-les-propositions-concretes-du-rn-aux-dialogues-de-bercy",
+            "status": "Communiqué 2023",
+            "published": "2023-09-06",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Remplacer l’IFI par un ISF ciblant la spéculation financière",
+            "source": "https://rassemblementnational.fr/communiques/economies-justice-fiscale-et-defense-du-pouvoir-dachat-les-propositions-concretes-du-rn-aux-dialogues-de-bercy",
+            "status": "Communiqué 2023",
+            "published": "2023-09-06",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Modifier le champ de la flat tax",
+            "source": "https://rassemblementnational.fr/communiques/economies-justice-fiscale-et-defense-du-pouvoir-dachat-les-propositions-concretes-du-rn-aux-dialogues-de-bercy",
+            "status": "Communiqué 2023",
+            "published": "2023-09-06",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
           }
         ],
         [],
@@ -810,11 +846,15 @@
         [],
         [],
         [],
-        [],
-        [],
-        [],
-        [],
-        [],
+        [
+          {
+            "text": "Sortir des règles européennes de fixation des prix de l’énergie",
+            "source": "https://rassemblementnational.fr/communiques/economies-justice-fiscale-et-defense-du-pouvoir-dachat-les-propositions-concretes-du-rn-aux-dialogues-de-bercy",
+            "status": "Communiqué 2023",
+            "published": "2023-09-06",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
         [],
         [],
         [],
@@ -828,94 +868,126 @@
       "id": "re",
       "name": "Renaissance",
       "family": "Centre",
-      "leader": "Gabriel Attal (figure nationale, fonction à revérifier)",
-      "history": "Mouvement lancé en 2016 sous le nom En marche !, devenu Renaissance en 2022.",
-      "next": "Suivre les arbitrages de candidature et le programme.",
+      "leader": "Gabriel Attal, figure nationale",
+      "history": "Fondé en 2016 sous le nom En marche !",
+      "next": "Surveiller les annonces, les alliances et la publication du programme 2027.",
       "url": "https://parti-renaissance.fr/",
-      "positions": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gabriel_Attal_2025_(close_crop).jpg?width=360",
-      "photoCredit": "Wikimedia Commons, licence sur la fiche",
-      "photoSource": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_(close_crop).jpg",
       "ideas": [
         [],
         [],
         [],
+        [
+          {
+            "text": "Soutenir localement les primo-accédants",
+            "source": "https://parti-renaissance.fr/nos-ambitions-municipales",
+            "status": "Programme municipal 2026, non programme national",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Favoriser le logement abordable des travailleurs",
+            "source": "https://parti-renaissance.fr/nos-ambitions-municipales",
+            "status": "Programme municipal 2026, non programme national",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [],
+        [
+          {
+            "text": "Faire de l’égalité femmes-hommes une priorité municipale",
+            "source": "https://parti-renaissance.fr/nos-ambitions-municipales",
+            "status": "Programme municipal 2026, non programme national",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [],
+        [],
+        [
+          {
+            "text": "Créer un compte individuel de droits à pension",
+            "source": "https://parti-renaissance.fr/petitions/refonder-notre-systeme-de-retraite",
+            "status": "Proposition de Gabriel Attal, non programme présidentiel",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Relier les droits aux euros cotisés",
+            "source": "https://parti-renaissance.fr/petitions/refonder-notre-systeme-de-retraite",
+            "status": "Proposition de Gabriel Attal, non programme présidentiel",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Assouplir le choix de l’âge de départ avec surcote",
+            "source": "https://parti-renaissance.fr/petitions/refonder-notre-systeme-de-retraite",
+            "status": "Proposition de Gabriel Attal, non programme présidentiel",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Créer un fonds de capitalisation doté de 1 000 € par naissance",
+            "source": "https://parti-renaissance.fr/petitions/refonder-notre-systeme-de-retraite",
+            "status": "Proposition de Gabriel Attal, non programme présidentiel",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Associer les partenaires sociaux au pilotage",
+            "source": "https://parti-renaissance.fr/petitions/refonder-notre-systeme-de-retraite",
+            "status": "Proposition de Gabriel Attal, non programme présidentiel",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
         [],
         [],
         [],
         [],
         [],
         [],
+        [
+          {
+            "text": "Développer l’autopartage rural",
+            "source": "https://parti-renaissance.fr/nos-ambitions-municipales",
+            "status": "Programme municipal 2026, non programme national",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
         [],
         [],
+        [
+          {
+            "text": "Développer les crèches familiales et la garde d’urgence",
+            "source": "https://parti-renaissance.fr/nos-ambitions-municipales",
+            "status": "Programme municipal 2026, non programme national",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
         [],
         [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        []
+        [
+          {
+            "text": "Moderniser les services publics locaux avec l’IA",
+            "source": "https://parti-renaissance.fr/nos-ambitions-municipales",
+            "status": "Programme municipal 2026, non programme national",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ]
       ]
     },
     {
       "id": "hor",
       "name": "Horizons",
       "family": "Centre droit",
-      "leader": "Édouard Philippe (fondateur)",
-      "history": "Parti fondé en 2021 par Édouard Philippe.",
-      "next": "Suivre les publications de campagne et les réunions publiques.",
+      "leader": "Édouard Philippe, fondateur",
+      "history": "Parti créé en 2021.",
+      "next": "Surveiller les annonces, les alliances et la publication du programme 2027.",
       "url": "https://horizonsleparti.fr/",
-      "positions": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
       "ideas": [
         [],
         [],
@@ -945,34 +1017,10 @@
       "id": "modem",
       "name": "MoDem",
       "family": "Centre",
-      "leader": "François Bayrou (fondateur, fonction actuelle à revérifier)",
-      "history": "Mouvement démocrate fondé en 2007.",
-      "next": "Suivre les décisions de candidature ou de soutien.",
+      "leader": "François Bayrou, fondateur",
+      "history": "Mouvement démocrate créé en 2007.",
+      "next": "Surveiller les annonces, les alliances et la publication du programme 2027.",
       "url": "https://www.mouvementdemocrate.fr/",
-      "positions": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
       "ideas": [
         [],
         [],
@@ -1002,91 +1050,290 @@
       "id": "lr",
       "name": "Les Républicains",
       "family": "Droite",
-      "leader": "Direction à confirmer depuis une source actualisée",
-      "history": "Parti fondé en 2015, successeur de l'UMP.",
-      "next": "Suivre la procédure de désignation et les propositions.",
+      "leader": "Bruno Retailleau, figure nationale",
+      "history": "Parti créé en 2015, successeur de l’UMP.",
+      "next": "Surveiller les annonces, les alliances et la publication du programme 2027.",
       "url": "https://republicains.fr/",
-      "positions": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
       "ideas": [
+        [
+          {
+            "text": "Revaloriser les enseignants",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Renforcer lecture, écriture et calcul",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Développer la voie professionnelle",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Encadrer l’usage de l’IA à l’école",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [],
+        [],
+        [
+          {
+            "text": "Simplifier l’urbanisme",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Favoriser l’accession à la propriété",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Revenir sur les interdictions de louer liées au DPE",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Créer un statut du bailleur privé",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Adapter la loi SRU",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [],
+        [],
+        [
+          {
+            "text": "Alléger les cotisations sur les heures supplémentaires",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Créer un revenu d’incitation à l’activité",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Mettre en place un compte social unique",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Réformer l’assurance chômage",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
         [],
         [],
         [],
         [],
+        [
+          {
+            "text": "Refonder le code du travail autour de 50 principes",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Développer la négociation collective",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Faciliter le travail des seniors",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [
+          {
+            "text": "Supprimer 50 règles jugées bloquantes",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Favoriser la réindustrialisation",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Soutenir la transmission du capital productif",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Réduire les prélèvements obligatoires",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [
+          {
+            "text": "Limiter les surtranspositions des normes européennes",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Faire de l’eau une ressource stratégique",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Moderniser les fermes",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Refonder la PAC pour sécuriser les revenus",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
+        [
+          {
+            "text": "Prolonger la trajectoire nucléaire à 80 ans",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Maîtriser les coûts des EPR2",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Développer l’hydroélectricité",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Arrêter les subventions aux nouvelles capacités éoliennes et photovoltaïques",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
         [],
         [],
         [],
+        [
+          {
+            "text": "Créer un revenu familial",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Renforcer les aides au troisième enfant",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Développer la garde des moins de trois ans",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ],
         [],
         [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        []
+        [
+          {
+            "text": "Développer la souveraineté des données",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Former aux métiers de l’IA",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          },
+          {
+            "text": "Soutenir les entreprises françaises et européennes de l’IA",
+            "source": "https://republicains.fr/nos-propositions/",
+            "status": "Propositions nationales 2026",
+            "published": "2026",
+            "explanation": "Position publiée dans la source primaire citée ; sa reprise dans le programme présidentiel 2027 n’est pas présumée."
+          }
+        ]
       ]
     },
     {
       "id": "rec",
       "name": "Reconquête !",
       "family": "Droite nationale",
-      "leader": "Éric Zemmour (fondateur)",
+      "leader": "Éric Zemmour, fondateur",
       "history": "Parti fondé en 2021.",
-      "next": "Suivre les annonces de candidature et le programme.",
+      "next": "Surveiller les annonces, les alliances et la publication du programme 2027.",
       "url": "https://www.parti-reconquete.fr/",
-      "positions": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
       "ideas": [
         [],
         [],
@@ -1116,34 +1363,10 @@
       "id": "dl",
       "name": "Debout la France",
       "family": "Souverainiste",
-      "leader": "Nicolas Dupont-Aignan (fondateur)",
-      "history": "Formation souverainiste fondée en 2008.",
-      "next": "Suivre les annonces et propositions.",
+      "leader": "Nicolas Dupont-Aignan, fondateur",
+      "history": "Parti fondé en 2008.",
+      "next": "Surveiller les annonces, les alliances et la publication du programme 2027.",
       "url": "https://www.debout-la-france.fr/",
-      "positions": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
       "ideas": [
         [],
         [],
@@ -1173,34 +1396,10 @@
       "id": "lo",
       "name": "Lutte ouvrière",
       "family": "Extrême gauche",
-      "leader": "Direction collective ; porte-parole à vérifier",
+      "leader": "Direction collective",
       "history": "Organisation trotskiste active depuis les années 1960.",
-      "next": "Suivre la désignation et les publications.",
+      "next": "Surveiller les annonces, les alliances et la publication du programme 2027.",
       "url": "https://www.lutte-ouvriere.org/",
-      "positions": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
       "ideas": [
         [],
         [],
@@ -1228,36 +1427,12 @@
     },
     {
       "id": "npa",
-      "name": "NPA et courants anticapitalistes",
+      "name": "Courants NPA",
       "family": "Extrême gauche",
-      "leader": "Directions et organisations multiples",
-      "history": "Courants issus notamment du Nouveau Parti anticapitaliste créé en 2009.",
-      "next": "Identifier les candidatures propres et les accords.",
+      "leader": "Directions multiples",
+      "history": "Courants issus du NPA fondé en 2009.",
+      "next": "Surveiller les annonces, les alliances et la publication du programme 2027.",
       "url": "https://nouveaupartianticapitaliste.org/",
-      "positions": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
       "ideas": [
         [],
         [],
@@ -1287,34 +1462,10 @@
       "id": "udr",
       "name": "Union des droites pour la République",
       "family": "Droite",
-      "leader": "Éric Ciotti (fondateur)",
+      "leader": "Éric Ciotti, fondateur",
       "history": "Formation créée en 2024.",
-      "next": "Suivre les accords électoraux et propositions.",
+      "next": "Surveiller les annonces, les alliances et la publication du programme 2027.",
       "url": "https://udr.fr/",
-      "positions": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
       "ideas": [
         [],
         [],
