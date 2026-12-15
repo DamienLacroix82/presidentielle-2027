@@ -1,17 +1,848 @@
-{"updated":"2026-12-15","topics":["Éducation","Santé","Écologie","Logement","Politique extérieure","Égalité femmes-hommes"],"parties":[
-{"id":"lfi","name":"La France insoumise","family":"Gauche","leader":"Direction collective ; Jean-Luc Mélenchon, figure nationale","history":"Mouvement créé en 2016 autour du programme L'Avenir en commun.","next":"Suivre les publications programmatiques et les annonces de campagne.","url":"https://lafranceinsoumise.fr/","positions":["Renforcement des services publics et de l'école publique.","Investissements dans l'hôpital public.","Planification écologique et transition énergétique.","Encadrement des loyers et logement social.","Diplomatie de non-alignement et coopération internationale.",null]},
-{"id":"eco","name":"Les Écologistes","family":"Écologie","leader":"Marine Tondelier (direction associée, à revérifier)","history":"Formation issue du courant écologiste, anciennement Europe Écologie Les Verts.","next":"Suivre les décisions d'alliance et les positions programmatiques propres.","url":"https://lesecologistes.fr/","positions":["Éducation publique et égalité des chances.","Renforcement de la santé publique.","Biodiversité, sobriété et décarbonation.","Rénovation énergétique et logement abordable.","Coopération européenne et diplomatie climatique.",null]},
-{"id":"ps","name":"Parti socialiste","family":"Gauche","leader":"Direction à confirmer depuis une source actualisée","history":"Parti issu du congrès d'Épinay de 1971, ancré dans la social-démocratie.","next":"Suivre la désignation du candidat et les propositions 2027.","url":"https://parti-socialiste.fr/","positions":["Moyens éducatifs et réduction des effectifs.","Défense de l'hôpital public.","Transition énergétique et renouvelables.","Soutien au logement social.",null,null]},
-{"id":"pcf","name":"Parti communiste français","family":"Gauche","leader":"Fabien Roussel (figure nationale, fonction à revérifier)","history":"Fondé en 1920 après le congrès de Tours ; tradition communiste et ouvrière.","next":"Suivre la candidature et le programme publiés.","url":"https://www.pcf.fr/","positions":[null,null,null,null,null,null]},
-{"id":"pp","name":"Place publique","family":"Gauche","leader":"Raphaël Glucksmann (figure nationale)","history":"Mouvement politique créé en 2018, pro-européen et social-écologiste.","next":"Suivre les engagements et les décisions d'alliance.","url":"https://place-publique.eu/","positions":[null,null,null,null,null,null]},
-{"id":"rn","name":"Rassemblement national","family":"Droite nationale","leader":"Jordan Bardella (direction associée, à revérifier)","history":"Fondé en 1972 sous le nom Front national ; renommé Rassemblement national en 2018.","next":"Suivre la désignation définitive et les livrets 2027.","url":"https://rassemblementnational.fr/","positions":["Priorité aux savoirs fondamentaux.","Accès aux soins et déserts médicaux.","Écologie du localisme et souveraineté énergétique.",null,null,null]},
-{"id":"re","name":"Renaissance","family":"Centre","leader":"Gabriel Attal (figure nationale, fonction à revérifier)","history":"Mouvement lancé en 2016 sous le nom En marche !, devenu Renaissance en 2022.","next":"Suivre les arbitrages de candidature et le programme.","url":"https://parti-renaissance.fr/","positions":[null,null,null,null,null,null]},
-{"id":"hor","name":"Horizons","family":"Centre droit","leader":"Édouard Philippe (fondateur)","history":"Parti fondé en 2021 par Édouard Philippe.","next":"Suivre les publications de campagne et les réunions publiques.","url":"https://horizonsleparti.fr/","positions":[null,null,null,null,null,null]},
-{"id":"modem","name":"MoDem","family":"Centre","leader":"François Bayrou (fondateur, fonction actuelle à revérifier)","history":"Mouvement démocrate fondé en 2007.","next":"Suivre les décisions de candidature ou de soutien.","url":"https://www.mouvementdemocrate.fr/","positions":[null,null,null,null,null,null]},
-{"id":"lr","name":"Les Républicains","family":"Droite","leader":"Direction à confirmer depuis une source actualisée","history":"Parti fondé en 2015, successeur de l'UMP.","next":"Suivre la procédure de désignation et les propositions.","url":"https://republicains.fr/","positions":[null,null,null,null,null,null]},
-{"id":"rec","name":"Reconquête !","family":"Droite nationale","leader":"Éric Zemmour (fondateur)","history":"Parti fondé en 2021.","next":"Suivre les annonces de candidature et le programme.","url":"https://www.parti-reconquete.fr/","positions":[null,null,null,null,null,null]},
-{"id":"dl","name":"Debout la France","family":"Souverainiste","leader":"Nicolas Dupont-Aignan (fondateur)","history":"Formation souverainiste fondée en 2008.","next":"Suivre les annonces et propositions.","url":"https://www.debout-la-france.fr/","positions":[null,null,null,null,null,null]},
-{"id":"lo","name":"Lutte ouvrière","family":"Extrême gauche","leader":"Direction collective ; porte-parole à vérifier","history":"Organisation trotskiste active depuis les années 1960.","next":"Suivre la désignation et les publications.","url":"https://www.lutte-ouvriere.org/","positions":[null,null,null,null,null,null]},
-{"id":"npa","name":"NPA et courants anticapitalistes","family":"Extrême gauche","leader":"Directions et organisations multiples","history":"Courants issus notamment du Nouveau Parti anticapitaliste créé en 2009.","next":"Identifier les candidatures propres et les accords.","url":"https://nouveaupartianticapitaliste.org/","positions":[null,null,null,null,null,null]},
-{"id":"udr","name":"Union des droites pour la République","family":"Droite","leader":"Éric Ciotti (fondateur)","history":"Formation créée en 2024.","next":"Suivre les accords électoraux et propositions.","url":"https://udr.fr/","positions":[null,null,null,null,null,null]}
-]}
+{
+  "updated": "2026-12-15",
+  "topics": [
+    "Éducation",
+    "Santé",
+    "Écologie",
+    "Logement",
+    "Politique extérieure",
+    "Égalité femmes-hommes"
+  ],
+  "parties": [
+    {
+      "id": "lfi",
+      "name": "La France insoumise",
+      "family": "Gauche",
+      "leader": "Direction collective ; Jean-Luc Mélenchon, figure nationale",
+      "history": "Mouvement créé en 2016 autour du programme L'Avenir en commun.",
+      "next": "Candidature de Jean-Luc Mélenchon soutenue par Les Écologistes dans le cadre de la coalition approuvée le 13 décembre 2026.",
+      "url": "https://lafranceinsoumise.fr/",
+      "positions": [
+        "Renforcement des services publics et de l'école publique.",
+        "Investissements dans l'hôpital public.",
+        "Planification écologique et transition énergétique.",
+        "Encadrement des loyers et logement social.",
+        "Diplomatie de non-alignement et coopération internationale.",
+        null
+      ],
+      "ideas": [
+        [
+          {
+            "text": "Renforcement des services publics et de l'école publique.",
+            "source": "https://lafranceinsoumise.fr/2022/06/28/declaration-politique-du-groupe-parlementaire-de-la-france-insoumise/",
+            "status": "Orientation historique, à préciser dans un programme 2027",
+            "published": "2022-06-28",
+            "kind": "proposition historique",
+            "explanation": "Renforcement des services publics et de l'école publique. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        [
+          {
+            "text": "Investissements dans l'hôpital public.",
+            "source": "https://lafranceinsoumise.fr/2022/06/28/declaration-politique-du-groupe-parlementaire-de-la-france-insoumise/",
+            "status": "Orientation historique, à préciser dans un programme 2027",
+            "published": "2022-06-28",
+            "kind": "proposition historique",
+            "explanation": "Investissements dans l'hôpital public. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        [
+          {
+            "text": "Planification écologique et transition énergétique.",
+            "source": "https://lafranceinsoumise.fr/2022/06/28/declaration-politique-du-groupe-parlementaire-de-la-france-insoumise/",
+            "status": "Orientation historique, à préciser dans un programme 2027",
+            "published": "2022-06-28",
+            "kind": "proposition historique",
+            "explanation": "Planification écologique et transition énergétique. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        [
+          {
+            "text": "Encadrement des loyers et logement social.",
+            "source": "https://lafranceinsoumise.fr/2022/06/28/declaration-politique-du-groupe-parlementaire-de-la-france-insoumise/",
+            "status": "Orientation historique, à préciser dans un programme 2027",
+            "published": "2022-06-28",
+            "kind": "proposition historique",
+            "explanation": "Encadrement des loyers et logement social. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        [
+          {
+            "text": "Diplomatie de non-alignement et coopération internationale.",
+            "source": "https://lafranceinsoumise.fr/2022/06/28/declaration-politique-du-groupe-parlementaire-de-la-france-insoumise/",
+            "status": "Orientation historique, à préciser dans un programme 2027",
+            "published": "2022-06-28",
+            "kind": "proposition historique",
+            "explanation": "Diplomatie de non-alignement et coopération internationale. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        []
+      ]
+    },
+    {
+      "id": "eco",
+      "name": "Les Écologistes",
+      "family": "Écologie",
+      "leader": "Marine Tondelier (direction associée, à revérifier)",
+      "history": "Formation issue du courant écologiste, anciennement Europe Écologie Les Verts.",
+      "next": "Accord de coalition avec LFI approuvé le 13 décembre 2026 (67 % des suffrages exprimés). Marine Tondelier a retiré sa candidature présidentielle ; le parti conserve son identité et ses orientations propres.",
+      "url": "https://lesecologistes.fr/",
+      "positions": [
+        "Éducation publique et égalité des chances.",
+        "Renforcement de la santé publique.",
+        "Biodiversité, sobriété et décarbonation.",
+        "Rénovation énergétique et logement abordable.",
+        "Coopération européenne et diplomatie climatique.",
+        null
+      ],
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/20210819_tondelier.m_5686.jpg?width=360",
+      "photoCredit": "Greenbox, CC BY-SA 4.0",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:20210819_tondelier.m_5686.jpg",
+      "ideas": [
+        [
+          {
+            "text": "Renforcer les moyens de l’Éducation nationale",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Renforcer les moyens de l’Éducation nationale. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Démocratiser l’accès à l’enseignement supérieur",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Démocratiser l’accès à l’enseignement supérieur. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Clarifier les parcours scolaires",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Clarifier les parcours scolaires. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Protéger les enfants en danger",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Protéger les enfants en danger. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        [
+          {
+            "text": "Investir dans l’hôpital public",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Investir dans l’hôpital public. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Rendre l’assurance maladie universelle",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Rendre l’assurance maladie universelle. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Protéger le grand âge",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Protéger le grand âge. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Créer un droit à une alimentation de qualité",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Créer un droit à une alimentation de qualité. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        [
+          {
+            "text": "Restaurer la biodiversité terrestre",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Restaurer la biodiversité terrestre. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Accélérer la transition énergétique",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Accélérer la transition énergétique. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Prioriser la sobriété",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Prioriser la sobriété. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Développer l’agroécologie",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Développer l’agroécologie. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Déployer des mobilités propres et accessibles",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Déployer des mobilités propres et accessibles. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        [
+          {
+            "text": "Répondre à la crise du logement",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Répondre à la crise du logement. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Développer une sécurité sociale climatique",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Développer une sécurité sociale climatique. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        [
+          {
+            "text": "Défendre une Europe plus fédérale",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Défendre une Europe plus fédérale. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Soutenir l’Ukraine face à la Russie",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Soutenir l’Ukraine face à la Russie. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Défendre le droit international",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Défendre le droit international. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Promouvoir une diplomatie de paix",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Promouvoir une diplomatie de paix. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Développer une diplomatie féministe",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Développer une diplomatie féministe. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        [
+          {
+            "text": "Amplifier la politique féministe",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Amplifier la politique féministe. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Défendre les droits des personnes LGBTQIA+",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Défendre les droits des personnes LGBTQIA+. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Lutter contre les discriminations",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Lutter contre les discriminations. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Développer une diplomatie féministe",
+            "source": "https://projet.lesecologistes.fr/pages/sommaire-detaille",
+            "status": "Position publiée, non programme 2027",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Développer une diplomatie féministe. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ps",
+      "name": "Parti socialiste",
+      "family": "Gauche",
+      "leader": "Direction à confirmer depuis une source actualisée",
+      "history": "Parti issu du congrès d'Épinay de 1971, ancré dans la social-démocratie.",
+      "next": "Suivre la désignation du candidat et les propositions 2027.",
+      "url": "https://parti-socialiste.fr/",
+      "positions": [
+        "Moyens éducatifs et réduction des effectifs.",
+        "Défense de l'hôpital public.",
+        "Transition énergétique et renouvelables.",
+        "Soutien au logement social.",
+        null,
+        null
+      ],
+      "ideas": [
+        [
+          {
+            "text": "Viser 23 élèves par classe dans le secondaire (proposition budgétaire 2026)",
+            "source": "https://parti-socialiste.fr/actualites/budget-2026-nos-propositions-pour-les-lyceen-nes-et-pour-leur-avenir-dans-lenseignement-superieur/",
+            "status": "Position publiée, non programme 2027",
+            "published": "2026-10-15",
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Viser 23 élèves par classe dans le secondaire (proposition budgétaire 2026). Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Recruter des CPE, AED et AESH",
+            "source": "https://parti-socialiste.fr/actualites/budget-2026-nos-propositions-pour-les-lyceen-nes-et-pour-leur-avenir-dans-lenseignement-superieur/",
+            "status": "Position publiée, non programme 2027",
+            "published": "2026-10-15",
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Recruter des CPE, AED et AESH. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Abroger Parcoursup et réformer l’orientation",
+            "source": "https://parti-socialiste.fr/actualites/budget-2026-nos-propositions-pour-les-lyceen-nes-et-pour-leur-avenir-dans-lenseignement-superieur/",
+            "status": "Position publiée, non programme 2027",
+            "published": "2026-10-15",
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Abroger Parcoursup et réformer l’orientation. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Ouvrir 100 000 places à l’université",
+            "source": "https://parti-socialiste.fr/actualites/budget-2026-nos-propositions-pour-les-lyceen-nes-et-pour-leur-avenir-dans-lenseignement-superieur/",
+            "status": "Position publiée, non programme 2027",
+            "published": "2026-10-15",
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Ouvrir 100 000 places à l’université. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Renforcer les bourses et les moyens des CROUS",
+            "source": "https://parti-socialiste.fr/actualites/budget-2026-nos-propositions-pour-les-lyceen-nes-et-pour-leur-avenir-dans-lenseignement-superieur/",
+            "status": "Position publiée, non programme 2027",
+            "published": "2026-10-15",
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Renforcer les bourses et les moyens des CROUS. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        [
+          {
+            "text": "Lancer un plan de reconstruction de l’hôpital public",
+            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
+            "status": "Contre-budget 2023, non programme 2027",
+            "published": "2023-10-31",
+            "kind": "proposition historique",
+            "explanation": "Lancer un plan de reconstruction de l’hôpital public. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Supprimer le reste à charge pour la moitié des Français les moins aisés",
+            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
+            "status": "Contre-budget 2023, non programme 2027",
+            "published": "2023-10-31",
+            "kind": "proposition historique",
+            "explanation": "Supprimer le reste à charge pour la moitié des Français les moins aisés. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Transformer la réduction d’impôt EHPAD en crédit d’impôt pour les ménages modestes",
+            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
+            "status": "Contre-budget 2023, non programme 2027",
+            "published": "2023-10-31",
+            "kind": "proposition historique",
+            "explanation": "Transformer la réduction d’impôt EHPAD en crédit d’impôt pour les ménages modestes. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        [
+          {
+            "text": "Financer 125 000 rénovations performantes supplémentaires",
+            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
+            "status": "Contre-budget 2023, non programme 2027",
+            "published": "2023-10-31",
+            "kind": "proposition historique",
+            "explanation": "Financer 125 000 rénovations performantes supplémentaires. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Proposer un abonnement de train national à 48 € par mois",
+            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
+            "status": "Contre-budget 2023, non programme 2027",
+            "published": "2023-10-31",
+            "kind": "proposition historique",
+            "explanation": "Proposer un abonnement de train national à 48 € par mois. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Doubler le Fonds vert pour les collectivités",
+            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
+            "status": "Contre-budget 2023, non programme 2027",
+            "published": "2023-10-31",
+            "kind": "proposition historique",
+            "explanation": "Doubler le Fonds vert pour les collectivités. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        [
+          {
+            "text": "Construire 125 000 logements sociaux neufs (objectif du contre-budget 2023 pour 2024)",
+            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
+            "status": "Contre-budget 2023, non programme 2027",
+            "published": "2023-10-31",
+            "kind": "proposition historique",
+            "explanation": "Construire 125 000 logements sociaux neufs (objectif du contre-budget 2023 pour 2024). Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Créer de nouvelles places d’hébergement d’urgence",
+            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
+            "status": "Contre-budget 2023, non programme 2027",
+            "published": "2023-10-31",
+            "kind": "proposition historique",
+            "explanation": "Créer de nouvelles places d’hébergement d’urgence. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Supprimer la niche fiscale Airbnb",
+            "source": "https://parti-socialiste.fr/vie-parlementaire/un-budget-contre-la-vie-chere-est-possible/",
+            "status": "Contre-budget 2023, non programme 2027",
+            "published": "2023-10-31",
+            "kind": "proposition historique",
+            "explanation": "Supprimer la niche fiscale Airbnb. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "pcf",
+      "name": "Parti communiste français",
+      "family": "Gauche",
+      "leader": "Fabien Roussel (figure nationale, fonction à revérifier)",
+      "history": "Fondé en 1920 après le congrès de Tours ; tradition communiste et ouvrière.",
+      "next": "Suivre la candidature et le programme publiés.",
+      "url": "https://www.pcf.fr/",
+      "positions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ideas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "pp",
+      "name": "Place publique",
+      "family": "Gauche",
+      "leader": "Raphaël Glucksmann (figure nationale)",
+      "history": "Mouvement politique créé en 2018, pro-européen et social-écologiste.",
+      "next": "Suivre les engagements et les décisions d'alliance.",
+      "url": "https://place-publique.eu/",
+      "positions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ideas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "rn",
+      "name": "Rassemblement national",
+      "family": "Droite nationale",
+      "leader": "Jordan Bardella (direction associée, à revérifier)",
+      "history": "Fondé en 1972 sous le nom Front national ; renommé Rassemblement national en 2018.",
+      "next": "Suivre la désignation définitive et les livrets 2027.",
+      "url": "https://rassemblementnational.fr/",
+      "positions": [
+        "Priorité aux savoirs fondamentaux.",
+        "Accès aux soins et déserts médicaux.",
+        "Écologie du localisme et souveraineté énergétique.",
+        null,
+        null,
+        null
+      ],
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/MEP_Jordan_Bardella.jpg?width=360",
+      "photoCredit": "© Union européenne, 2024",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:MEP_Jordan_Bardella.jpg",
+      "ideas": [
+        [
+          {
+            "text": "Mettre l’accent sur les savoirs fondamentaux",
+            "source": "https://rassemblementnational.fr/livrets-thematiques",
+            "status": "Livret thématique, engagement 2027 à confirmer",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Mettre l’accent sur les savoirs fondamentaux. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        [
+          {
+            "text": "Agir sur l’accès aux soins et les déserts médicaux",
+            "source": "https://rassemblementnational.fr/livrets-thematiques",
+            "status": "Livret thématique, engagement 2027 à confirmer",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Agir sur l’accès aux soins et les déserts médicaux. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        [
+          {
+            "text": "Promouvoir une « écologie du localisme »",
+            "source": "https://rassemblementnational.fr/livrets-thematiques",
+            "status": "Livret thématique, engagement 2027 à confirmer",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Promouvoir une « écologie du localisme ». Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          },
+          {
+            "text": "Mettre en avant la souveraineté énergétique",
+            "source": "https://rassemblementnational.fr/livrets-thematiques",
+            "status": "Livret thématique, engagement 2027 à confirmer",
+            "published": null,
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Mettre en avant la souveraineté énergétique. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        [
+          {
+            "text": "Maintenir la définition des projets de logement social au niveau national et local plutôt qu’au niveau de la Commission européenne",
+            "source": "https://rassemblementnational.fr/communiques/logement-social-et-simplification-environnementale-le-rn-fait-reculer-bruxelles",
+            "status": "Communiqué de novembre 2026, non programme 2027",
+            "published": "2026-11",
+            "kind": "orientation publique à confirmer pour 2027",
+            "explanation": "Maintenir la définition des projets de logement social au niveau national et local plutôt qu’au niveau de la Commission européenne. Cette formulation résume une publication de la formation et ne constitue pas, à ce stade, un engagement présidentiel officiellement validé pour 2027.",
+            "verified": "source primaire indiquée ; contexte et actualité à revérifier"
+          }
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "re",
+      "name": "Renaissance",
+      "family": "Centre",
+      "leader": "Gabriel Attal (figure nationale, fonction à revérifier)",
+      "history": "Mouvement lancé en 2016 sous le nom En marche !, devenu Renaissance en 2022.",
+      "next": "Suivre les arbitrages de candidature et le programme.",
+      "url": "https://parti-renaissance.fr/",
+      "positions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gabriel_Attal_2025_(close_crop).jpg?width=360",
+      "photoCredit": "Wikimedia Commons, licence sur la fiche",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_(close_crop).jpg",
+      "ideas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "hor",
+      "name": "Horizons",
+      "family": "Centre droit",
+      "leader": "Édouard Philippe (fondateur)",
+      "history": "Parti fondé en 2021 par Édouard Philippe.",
+      "next": "Suivre les publications de campagne et les réunions publiques.",
+      "url": "https://horizonsleparti.fr/",
+      "positions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ideas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "modem",
+      "name": "MoDem",
+      "family": "Centre",
+      "leader": "François Bayrou (fondateur, fonction actuelle à revérifier)",
+      "history": "Mouvement démocrate fondé en 2007.",
+      "next": "Suivre les décisions de candidature ou de soutien.",
+      "url": "https://www.mouvementdemocrate.fr/",
+      "positions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ideas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "lr",
+      "name": "Les Républicains",
+      "family": "Droite",
+      "leader": "Direction à confirmer depuis une source actualisée",
+      "history": "Parti fondé en 2015, successeur de l'UMP.",
+      "next": "Suivre la procédure de désignation et les propositions.",
+      "url": "https://republicains.fr/",
+      "positions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ideas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "rec",
+      "name": "Reconquête !",
+      "family": "Droite nationale",
+      "leader": "Éric Zemmour (fondateur)",
+      "history": "Parti fondé en 2021.",
+      "next": "Suivre les annonces de candidature et le programme.",
+      "url": "https://www.parti-reconquete.fr/",
+      "positions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ideas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "dl",
+      "name": "Debout la France",
+      "family": "Souverainiste",
+      "leader": "Nicolas Dupont-Aignan (fondateur)",
+      "history": "Formation souverainiste fondée en 2008.",
+      "next": "Suivre les annonces et propositions.",
+      "url": "https://www.debout-la-france.fr/",
+      "positions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ideas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "lo",
+      "name": "Lutte ouvrière",
+      "family": "Extrême gauche",
+      "leader": "Direction collective ; porte-parole à vérifier",
+      "history": "Organisation trotskiste active depuis les années 1960.",
+      "next": "Suivre la désignation et les publications.",
+      "url": "https://www.lutte-ouvriere.org/",
+      "positions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ideas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "npa",
+      "name": "NPA et courants anticapitalistes",
+      "family": "Extrême gauche",
+      "leader": "Directions et organisations multiples",
+      "history": "Courants issus notamment du Nouveau Parti anticapitaliste créé en 2009.",
+      "next": "Identifier les candidatures propres et les accords.",
+      "url": "https://nouveaupartianticapitaliste.org/",
+      "positions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ideas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "udr",
+      "name": "Union des droites pour la République",
+      "family": "Droite",
+      "leader": "Éric Ciotti (fondateur)",
+      "history": "Formation créée en 2024.",
+      "next": "Suivre les accords électoraux et propositions.",
+      "url": "https://udr.fr/",
+      "positions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ideas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  ]
+}
