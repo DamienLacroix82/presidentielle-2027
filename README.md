@@ -1,18 +1,19 @@
-# Comparateur présidentielle 2027
+# Agora 2027 - site statique GitHub Pages
 
-## Publication
-1. Créer un dépôt public GitHub, puis y envoyer tous les fichiers de ce dossier, y compris `.github/workflows/veille.yml`.
-2. Dans Settings > Pages, choisir Deploy from a branch, `main`, dossier `/ (root)`.
-3. Dans Settings > Actions > General, autoriser les workflows à écrire dans le dépôt (Read and write permissions), si nécessaire.
-4. Dans Actions, lancer une première fois « Veille quotidienne des publications officielles » via `Run workflow`.
-5. Le site sera accessible à `https://UTILISATEUR.github.io/NOM_DU_DEPOT/`.
+## Mise à jour de ton dépôt existant
+1. Remplace `index.html` et `data.json` à la racine de la branche `main`.
+2. Ajoute `monitor.py`, `monitoring.json` et `.github/workflows/veille.yml` en conservant le chemin exact.
+3. Dans **Settings > Pages**, garde `Deploy from a branch`, `main`, `/(root)`.
+4. Dans **Settings > Actions > General**, autorise les workflows et les droits d'écriture si nécessaire.
+5. Dans **Actions**, lance **Veille quotidienne des sources publiques** avec **Run workflow**.
+6. Vérifie le site public après déploiement. La veille peut échouer si Vie-publique modifie son HTML ; GitHub Actions affichera alors l'erreur et les anciennes données seront conservées.
 
-## Mise à jour
-- La veille des liens officiels est automatique chaque jour à 06:20 UTC, sous réserve des limites et de la disponibilité de GitHub Actions et du site source.
-- Les **mesures programmatiques ne sont jamais réécrites automatiquement** : une actualité peut être une citation, une analyse ou un ancien programme. Vérifier chaque proposition puis modifier `data.json` avec sa source et la date d'édition.
-- Ajouter une formation dans `groups`, avec exactement cinq entrées `measures` (une par thème). Utiliser `null` pour les thèmes non documentés.
-- Les fichiers doivent être servis via HTTP(S) : l'ouverture directe de `index.html` en `file://` ne permet pas toujours de charger `data.json`.
-- Aucun backend, compte utilisateur ou clé API requis. Ne pas supprimer les fichiers JSON.
+## Éditorial et impartialité
+- `data.json` contient les profils et orientations historiques. Plusieurs profils et responsables restent à vérifier. Le fichier n'est **pas** une liste officielle des candidats.
+- Une synthèse ne doit être publiée qu'avec source primaire, date, contexte, statut et distinction entre programme ancien et programme 2027. La structure actuelle est une maquette éditoriale à enrichir de références mesure par mesure avant publication comme base de référence.
+- La veille **automatique** ne met à jour que `monitoring.json`. Les programmes ne se mettent **pas** à jour automatiquement : une validation humaine est nécessaire pour éviter les erreurs et la propagande involontaire.
+- Pour une couverture réellement exhaustive, ajouter plusieurs sources institutionnelles et les documents officiels de chaque formation, une base de propositions sourcées et un contrôle de doublons/contradictions.
+- Ne jamais confondre responsable de parti et candidat officiellement validé. La liste officielle est attendue le 26 mars 2027.
 
-## Limites
-La liste officielle des candidats ne sera connue qu'en mars 2027. Les profils présents sont des formations/courants à suivre, pas une liste officielle ni exhaustive des candidatures individuelles. Les positions historiques ne valent pas engagement pour 2027. Les liens des programmes peuvent changer et doivent être revérifiés. L'automate collecte des liens sur vie-publique.fr ; il ne transforme pas des nouvelles en propositions politiques.
+## Tests
+`python -m json.tool data.json` puis `python -m http.server 8000` et ouvrir http://localhost:8000/.
